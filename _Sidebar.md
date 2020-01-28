@@ -1,4 +1,4 @@
-# Lymphedema Center Wiki
+## General
 
 [Home](https://github.com/Lymphedema-Center/website/wiki)
 
