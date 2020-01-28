@@ -1,8 +1,12 @@
+# Lymphedema Center Wiki
+
 [Home](https://github.com/Lymphedema-Center/website/wiki)
 
 [User Manual](https://github.com/Lymphedema-Center/website/wiki/User-Manual)
 
 [Meeting Minutes](https://github.com/Lymphedema-Center/website/wiki/Meeting-Minutes)
+
+## Sprints
 
 [Sprint 1](https://github.com/Lymphedema-Center/website/wiki/Sprint-1)
 
