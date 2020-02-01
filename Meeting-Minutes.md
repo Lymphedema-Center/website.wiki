@@ -5,3 +5,9 @@
 * Everyone will download ZenHub & join Github Organization
 * Team will gather ideas for Gantt chart
 * Team will update project proposal
+
+## 1/31
+* Annika & Kent set up meeting with Mindy for Thursday at 1:30 PM
+* Marco discussed using Python for image recognition
+* Spencer plans to: set up project, add CI, add public deployment, add testing
+* Will need someone to submit reimbursement request through the university
