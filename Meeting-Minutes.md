@@ -12,7 +12,7 @@
 * Spencer plans to: set up project, add CI, add public deployment, add testing
 * Will need someone to submit reimbursement request through the university
 
-## 1/5
+## 2/5
 * Annika will start researching Symptoms Guide content & Preventative Measures content
     * Visit the [Figma Link]() for an idea of the info you need to see
 * Marco|Kent will look into getting reimbursement from university for:
