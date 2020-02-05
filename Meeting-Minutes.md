@@ -11,3 +11,7 @@
 * Marco discussed using Python for image recognition
 * Spencer plans to: set up project, add CI, add public deployment, add testing
 * Will need someone to submit reimbursement request through the university
+
+## 1/5
+* Annika will start researching Symptoms Guide content & Preventative Measures content
+* Marco, Kent, & Spencer are working on setting up homepage
