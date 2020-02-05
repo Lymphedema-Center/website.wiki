@@ -33,7 +33,7 @@ Currently there is no cure for lymphedema, but because lymphedema is a progressi
 - deployment instructions (updated on Github Wiki)
 
 ## Figma Link
-[Figma Design Document](https://www.figma.com/file/LimAKu8wc91OsDBWkfbDmz/Website?node-id=0%3A1)
+[Figma Design Document](https://www.figma.com/file/LimAKu8wc91OsDBWkfbDmz/Website?node-id=506%3A479)
 
 # Sprint Goals
 ## [Sprint 1](https://github.com/Lymphedema-Center/website/wiki/Sprint-1)
