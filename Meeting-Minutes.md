@@ -14,4 +14,9 @@
 
 ## 1/5
 * Annika will start researching Symptoms Guide content & Preventative Measures content
-* Marco, Kent, & Spencer are working on setting up homepage
+    * Visit the [Figma Link]() for an idea of the info you need to see
+* Marco|Kent will look into getting reimbursement from university for:
+    1. Domain Name = $12.00
+    2. Logo = $8.00
+* Annika, Marco, and Kent will update their Github photos to a headshot that is easily identifiable for Gantt chart snapshots
+* Spencer will work on user stories for the Homepage
