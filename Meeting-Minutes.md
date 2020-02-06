@@ -1,16 +1,14 @@
 # Sprint 1
-## 1/27
-* Annika will contact Mindy and Prof. Liu for a meeting
-* Team will work together to set up Wiki pages
-* Everyone will download ZenHub & join Github Organization
-* Team will gather ideas for Gantt chart
-* Team will update project proposal
-
-## 1/31
-* Annika & Kent set up meeting with Mindy for Thursday at 1:30 PM
-* Marco discussed using Python for image recognition
-* Spencer plans to: set up project, add CI, add public deployment, add testing
-* Will need someone to submit reimbursement request through the university
+## 2/6
+* Had meeting with Prof. Liu
+* Discussed adding 'Mental Health' page
+    * Potential: 'Self Help Group', overlap with forums?
+    * Add links to resources for mental health
+    * Add links to Mental Health Care Professionals
+        * Potential: Use geolocation to locate professionals near patients?
+* Figma:
+    * Record Figma demo for the folks at: [https://lymphaticnetwork.org/](https://lymphaticnetwork.org/)
+    * Also send shareable link
 
 ## 2/5
 * Annika will start researching Symptoms Guide content & Preventative Measures content
@@ -20,3 +18,16 @@
     2. Logo = $8.00
 * Annika, Marco, and Kent will update their Github photos to a headshot that is easily identifiable for Gantt chart snapshots
 * Spencer will work on user stories for the Homepage
+
+## 1/31
+* Annika & Kent set up meeting with Mindy for Thursday at 1:30 PM
+* Marco discussed using Python for image recognition
+* Spencer plans to: set up project, add CI, add public deployment, add testing
+* Will need someone to submit reimbursement request through the university
+
+## 1/27
+* Annika will contact Mindy and Prof. Liu for a meeting
+* Team will work together to set up Wiki pages
+* Everyone will download ZenHub & join Github Organization
+* Team will gather ideas for Gantt chart
+* Team will update project proposal
