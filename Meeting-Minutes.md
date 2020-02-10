@@ -1,4 +1,12 @@
 # Sprint 1
+## 2/10
+* Had bi-weekly meeting
+* Planned & assigned task for the sprint backlog
+* Annika: Will collect info on the Symptoms Guide page. See issue [#49](https://github.com/Lymphedema-Center/website/issues/49)
+* Marco: Will research Preventative Measures page. See issue [#50](https://github.com/Lymphedema-Center/website/issues/50)
+* Kent: Will contact Mindy after info has been collected and check if all valid. She should let us know what we need to and don't need to include.
+* Spencer: Will start work on the Symptoms Guide. 
+
 ## 2/6
 * Had meeting with Prof. Liu
 * Discussed adding 'Mental Health' page
